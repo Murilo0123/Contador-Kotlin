@@ -1,4 +1,4 @@
-# Contador
+# Contador - Murilo Monteiro Silva
 
 App simples em Jetpack Compose que implementa um contador com botões de incrementar e decrementar.
 
